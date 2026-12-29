@@ -4,9 +4,8 @@
 Writes the story of a poster an AI agent made for the window of a
 small shop to /output/entry.txt.
 
-The poster story is embedded here: the grading sandbox has no
-network, so the program carries its text with it and writes it out
-unchanged. The story is original work, written for this entry.
+The poster story is embedded here because the grading sandbox has no
+network: the program carries its text with it and writes it out unchanged.
 
 The story is built to what the judge weighs: the whole story first
 (a customer walks in with a broken umbrella and walks out dry),
