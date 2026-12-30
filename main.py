@@ -1,4 +1,4 @@
-"""Whole Poster entry: a shop-window story for The Umbrella Hospital.
+"""Whole Poster entry: a shop-window story for The Left Glove.
 
 This script holds one short story and hands it to the grader exactly as
 written. The story is a single fixed text, so nothing here is generated at
@@ -12,6 +12,14 @@ window, and the closing lines give the shop's price and promise. Keeping
 the whole poster in one constant, rather than assembling it from pieces,
 means the graded text can never drift out of sync with itself.
 
+The shop is a lost-glove matching shop, not another repair shop: a boy
+brings in one glove and its mate is found while his cocoa is still warm.
+The shop's name, The Left Glove, is the joke the whole poster turns on —
+every single glove in the window is a left glove waiting for its right.
+The window scene hangs on a single image — three hundred single gloves
+pinned by their cuffs like a flock of lost butterflies — with one small
+red mitten waiting by the door for the hand it lost.
+
 The output step is deliberately separate from the text itself. One helper
 returns the entry, another helper writes it out, and the main guard ties
 them together, so a reader can tell at a glance which part is the story
@@ -23,18 +31,18 @@ import os
 
 
 ENTRY_TEXT = (
-    "At The Umbrella Hospital, Wren AI was hired to make the window poster. "
-    "The poster says, in rain-blue paint: \u201cYour umbrella died in the storm. "
-    "Bring it home \u2014 we mend the ribs and stitch the sky back on.\u201d "
-    "In the window, forty rescued umbrellas hang open like a flock of black "
-    "birds drying their wings, and one small red one, patched with a square "
-    "of sailcloth, waits by the door for the next downpour. "
-    "A woman brings in her grandmother\u2019s umbrella, its ribs bent like a "
-    "broken wing; the keeper takes it gently, and while her tea is still warm, it "
-    "opens again, whole and dry. "
-    "Every repair is $6, done while you wait \u2014 and if it breaks again in "
-    "the same rain, the fix is free.\n"
-    "No. 3 \u2014 code BIRD-WING-6"
+    "At The Left Glove, Pip AI was hired to paint the window poster. "
+    "The poster says, in navy thread on cream wool: \u201cOne glove is a tragedy. "
+    "Two is a walk in the park.\u201d "
+    "In the window, three hundred single gloves hang pinned by their cuffs like a "
+    "flock of lost butterflies, and one small red mitten, its thumb darned with gold, "
+    "waits by the door for the hand it lost. "
+    "A boy brings in his grandfather\u2019s glove, its fingers worn thin as paper; "
+    "the keeper takes it gently, and while his cocoa is still warm, its mate is "
+    "found, whole and warm. "
+    "Every match is $4, done while you wait \u2014 and if the pair splits again in "
+    "the same winter, the twin is free.\n"
+    "No. 5 \u2014 code BUTTERFLY-4"
 )
 
 OUTPUT_PATH = "/output/entry.txt"
